@@ -1,0 +1,101 @@
+material_id,material_category,criticality,standard_unit_price
+MAT0001,Chemicals,Low,19.74
+MAT0002,Chemicals,Medium,25.65
+MAT0003,Packaging,Medium,48.03
+MAT0004,Chemicals,High,9.47
+MAT0005,Office Supplies,Low,24.21
+MAT0006,Chemicals,High,24.16
+MAT0007,Maintenance,Medium,46.36
+MAT0008,Maintenance,Medium,18.52
+MAT0009,Raw Materials,Low,37.43
+MAT0010,Maintenance,Medium,53.63
+MAT0011,Raw Materials,Medium,5.05
+MAT0012,Maintenance,Medium,56.54
+MAT0013,Office Supplies,High,10.09
+MAT0014,Raw Materials,Medium,9.25
+MAT0015,Spare Parts,Medium,2.22
+MAT0016,Safety,Medium,11.68
+MAT0017,Packaging,Low,22.11
+MAT0018,Maintenance,Medium,16.34
+MAT0019,Chemicals,Medium,15.33
+MAT0020,Maintenance,Low,9.12
+MAT0021,Chemicals,Medium,44.42
+MAT0022,Safety,Medium,47.79
+MAT0023,Safety,High,31.02
+MAT0024,Safety,Medium,4.91
+MAT0025,Chemicals,Medium,136.82
+MAT0026,Maintenance,Medium,24.97
+MAT0027,Safety,Low,34.18
+MAT0028,Office Supplies,Medium,6.7
+MAT0029,Raw Materials,High,22.0
+MAT0030,Chemicals,Medium,30.9
+MAT0031,Chemicals,Low,19.83
+MAT0032,Maintenance,Medium,44.6
+MAT0033,Chemicals,Medium,62.82
+MAT0034,Chemicals,High,7.58
+MAT0035,Safety,Medium,43.82
+MAT0036,Maintenance,Medium,30.43
+MAT0037,Safety,High,22.11
+MAT0038,Raw Materials,Medium,6.32
+MAT0039,Raw Materials,Medium,72.52
+MAT0040,Safety,Medium,30.49
+MAT0041,Raw Materials,Medium,5.33
+MAT0042,Maintenance,Medium,18.27
+MAT0043,Packaging,High,28.84
+MAT0044,Safety,Medium,33.29
+MAT0045,Office Supplies,Medium,20.04
+MAT0046,Office Supplies,Medium,29.17
+MAT0047,Chemicals,High,120.92
+MAT0048,Raw Materials,Medium,76.5
+MAT0049,Office Supplies,Medium,10.39
+MAT0050,Chemicals,Medium,13.77
+MAT0051,Packaging,Low,20.31
+MAT0052,Maintenance,High,5.48
+MAT0053,Maintenance,Low,7.59
+MAT0054,Maintenance,Medium,6.07
+MAT0055,Office Supplies,Low,8.86
+MAT0056,Packaging,Medium,67.47
+MAT0057,Office Supplies,High,11.2
+MAT0058,Raw Materials,Medium,9.76
+MAT0059,Office Supplies,Medium,44.98
+MAT0060,Packaging,Medium,15.5
+MAT0061,Packaging,Medium,31.03
+MAT0062,Raw Materials,Medium,12.4
+MAT0063,Packaging,Medium,5.25
+MAT0064,Packaging,Medium,32.27
+MAT0065,Maintenance,High,6.42
+MAT0066,Raw Materials,Medium,14.76
+MAT0067,Spare Parts,Medium,12.35
+MAT0068,Spare Parts,Low,25.95
+MAT0069,Packaging,Medium,14.23
+MAT0070,Spare Parts,Low,20.04
+MAT0071,Spare Parts,Medium,6.37
+MAT0072,Packaging,Low,109.98
+MAT0073,Spare Parts,Low,8.5
+MAT0074,Office Supplies,High,58.04
+MAT0075,Chemicals,Medium,25.02
+MAT0076,Raw Materials,Medium,24.85
+MAT0077,Chemicals,Low,29.47
+MAT0078,Packaging,Medium,4.93
+MAT0079,Maintenance,Medium,48.09
+MAT0080,Raw Materials,Low,14.75
+MAT0081,Packaging,Low,58.46
+MAT0082,Maintenance,Medium,19.67
+MAT0083,Chemicals,High,16.45
+MAT0084,Packaging,Low,7.9
+MAT0085,Raw Materials,Medium,12.03
+MAT0086,Raw Materials,Medium,31.12
+MAT0087,Safety,Low,7.8
+MAT0088,Office Supplies,Medium,4.52
+MAT0089,Spare Parts,Low,11.18
+MAT0090,Maintenance,Medium,43.47
+MAT0091,Safety,Medium,92.3
+MAT0092,Spare Parts,Medium,12.91
+MAT0093,Spare Parts,Medium,6.43
+MAT0094,Packaging,High,16.87
+MAT0095,Spare Parts,Low,25.72
+MAT0096,Office Supplies,Medium,35.24
+MAT0097,Raw Materials,Medium,122.45
+MAT0098,Safety,Low,26.62
+MAT0099,Spare Parts,Low,83.46
+MAT0100,Packaging,Medium,15.33
