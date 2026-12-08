@@ -1,0 +1,21 @@
+supplier_id,supplier_name,country,supplier_category
+S001,Supplier A,France,Strategic
+S002,Supplier B,Italy,Preferred
+S003,Supplier C,Belgium,Preferred
+S004,Supplier D,Italy,Preferred
+S005,Supplier E,Italy,Preferred
+S006,Supplier F,Germany,Preferred
+S007,Supplier G,Belgium,Strategic
+S008,Supplier H,Belgium,Preferred
+S009,Supplier I,Belgium,Preferred
+S010,Supplier J,Italy,Preferred
+S011,Supplier K,France,Transactional
+S012,Supplier L,Belgium,Strategic
+S013,Supplier M,Poland,Preferred
+S014,Supplier N,Italy,Preferred
+S015,Supplier O,Germany,Strategic
+S016,Supplier P,France,Preferred
+S017,Supplier Q,Poland,Strategic
+S018,Supplier R,Poland,Strategic
+S019,Supplier S,Germany,Transactional
+S020,Supplier T,France,Transactional
