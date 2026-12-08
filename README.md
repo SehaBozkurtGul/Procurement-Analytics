@@ -14,3 +14,13 @@ The analysis focuses on transforming raw purchasing data into meaningful insight
 - **Power BI:** Data visualization, KPI tracking, and interactive dashboards.
 - **Excel:** Initial data inspection and validation.
 - **GitHub:** Version control and project documentation.
+
+## Project Objectives
+
+The main objectives of this project are:
+
+- Evaluate supplier delivery performance and identify recurring delays.
+- Analyze purchasing process efficiency and approval lead times.
+- Monitor purchase order status and outstanding orders.
+- Identify suppliers, materials, and plants that require further investigation.
+- Develop actionable recommendations based on data analysis.
